@@ -79,7 +79,10 @@ def normalize(date: str) -> Path:
         out = out.merge(c.drop_duplicates("nct_id"), on="nct_id", how="left")
     # rows broken by embedded line breaks have no valid NCT id: drop them
     out = out[out.nct_id.str.fullmatch(r"NCT\d{8}", na=False)].drop_duplicates("nct_id")
-    out.loc[~out.primary_completion_type.isin(["Actual", "Anticipated", "Estimated"]), "primary_completion_type"] = pd.NA
+    # Newer AACT exports use upper case (ESTIMATED/ACTUAL); map all to one spelling.
+    for c in ["primary_completion_type", "completion_type", "enrollment_type"]:
+        v = out[c].astype("string").str.strip().str.upper().map({"ACTUAL": "Actual", "ANTICIPATED": "Anticipated", "ESTIMATED": "Anticipated"})
+        out[c] = v
     out["snapshot_date"] = pd.Timestamp(date)
 
     SNAP.mkdir(parents=True, exist_ok=True)

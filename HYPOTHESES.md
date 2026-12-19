@@ -90,3 +90,4 @@ and B3 to be the most informative test.
 
 | Date | Change | Reason |
 |------|--------|--------|
+| 2026-12-19 | Event filter changed from "old date labelled Anticipated" to "old date still in the future at the earlier snapshot". | A normalization bug blanked the date-type field in the 10 newest snapshots. The new rule needs no type field, agrees with the label 100% of the time where both exist, and drops stale past-dated records that are paperwork cleanup rather than news. Made before any returns were computed. |
