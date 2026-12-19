@@ -13,7 +13,7 @@ credible and a null is less conclusive.
 | S2 | Day 0 = first trading day on or after the public posting date. | Information can only be traded once public. A Saturday posting is tradable Monday. | Neutral. |
 | S3 | Calendar-time portfolio alpha is the headline test. | Event-level t-tests assume independent events. Biotech returns are correlated, and one firm can post many updates. The dry run on random data showed the big-pharma placebo "significant" at p = 0.03 for this reason. | Conservative: wider, honest standard errors. |
 | S4 | Holm correction within each family of cross-sectional splits. | Slicing many ways finds something by chance. | Conservative. |
-| S5 | Hypotheses frozen in git before any returns were computed (commit `bbdbcaf`). One amendment, logged with its reason, also before results. | Prevents fitting the story to the data. | — |
+| S5 | Hypotheses frozen in git before any returns were computed (commit `dbe41f1`). One amendment, logged with its reason, also before results. | Prevents fitting the story to the data. | — |
 
 ## Study A: trial delays
 

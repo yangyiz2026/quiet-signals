@@ -113,7 +113,7 @@ bootstrap. Calendar-time portfolios handle events that cluster in time.
 Cross-sectional splits get a Holm correction.
 
 **Pre-registration.** Hypotheses were committed to git *before* any stock
-return was computed ([`HYPOTHESES.md`](HYPOTHESES.md), commit `bbdbcaf`).
+return was computed ([`HYPOTHESES.md`](HYPOTHESES.md), commit `dbe41f1`).
 Every later change is in its amendment log with a reason. All 24 judgment
 calls are listed in [`docs/ASSUMPTIONS.md`](docs/ASSUMPTIONS.md), each with
 the direction it biases the result.
