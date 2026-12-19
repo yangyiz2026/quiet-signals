@@ -1,0 +1,65 @@
+sponsor_pattern,ticker,valid_from,valid_to,note
+^novartis,NVS,,,Novartis ADR
+^sandoz,NVS,,2023-10-03,Sandoz was part of Novartis until the Oct 2023 spin-off
+^astrazeneca,AZN,,,
+^medimmune,AZN,,,AstraZeneca biologics arm
+^alexion,AZN,2021-07-21,,Acquired by AstraZeneca Jul 2021; CELG-style delisting before means no price data
+^pfizer,PFE,,,
+^hospira,PFE,,,
+^wyeth,PFE,,,
+^hoffmann-la roche|^roche|^genentech|^chugai,RHHBY,,,Roche ADR (OTC); Chugai is majority-owned by Roche but separately listed (4519.T) - mapped to Roche as parent
+^eli lilly,LLY,,,
+^glaxosmithkline|^gsk|^viiv,GSK,,,ViiV is majority-owned by GSK
+^abbvie,ABBV,,,
+^allergan,ABBV,2020-05-08,,Acquired by AbbVie May 2020
+^amgen,AMGN,,,
+^sanofi|^genzyme,SNY,,,
+^bristol-myers squibb|^bristol myers squibb,BMY,,,
+^celgene,BMY,2019-11-20,,Acquired by BMS Nov 2019
+^bayer,BAYRY,,,
+^janssen|^johnson & johnson|^actelion,JNJ,,,Actelion acquired Jun 2017
+^merck sharp & dohme|^msd ,MRK,,,
+^emd serono|^merck kgaa,MKKGY,,,Merck KGaA ADR (OTC)
+^regeneron,REGN,,,
+^gilead,GILD,,,
+^kite,GILD,2017-10-03,,Kite acquired by Gilead Oct 2017
+^takeda|^millennium pharmaceuticals,TAK,,,
+^shire,TAK,2019-01-08,,Acquired by Takeda Jan 2019
+^incyte,INCY,,,
+^novo nordisk,NVO,,,
+^astellas,ALPMY,,,Astellas ADR (OTC)
+^boston scientific,BSX,,,
+^biogen,BIIB,,,
+^ucb,UCBJY,,,UCB ADR (OTC)
+^beigene,ONC,,,BeiGene renamed BeOne (ticker ONC); Yahoo carries history under current ticker
+^eisai,ESALY,,,
+^modernatx|^moderna,MRNA,,,
+^alcon,ALC,2019-04-09,,Alcon spun off from Novartis Apr 2019
+^alcon,NVS,,2019-04-08,
+^biontech,BNTX,,,
+^vertex,VRTX,,,
+^h. lundbeck|^lundbeck,HLUYY,,,
+^otsuka,OTSKY,,,
+^ipsen,IPSEY,,,
+^csl,CSLLY,,,
+^genmab,GMAB,,,
+^daiichi sankyo,DSNKY,,,
+^abbott,ABT,,,
+^ionis,IONS,,,
+^teva,TEVA,,,
+^boehringer ingelheim,,,,Private
+^ferring,,,,Private
+^chiesi,,,,Private
+^leo pharma,,,,Private (foundation-owned)
+^idorsia,IDIA.SW,,,
+^jiangsu hengrui,600276.SS,,,
+^medtronic,MDT,,,
+^edwards lifesciences,EW,,,
+^stryker,SYK,,,
+^zimmer,ZBH,,,
+^baxter,BAX,,,
+^galderma,GALD.SW,2024-03-22,,IPO Mar 2024
+^servier,,,,Private
+^grifols,GRFS,,,
+^seagen|^seattle genetics,PFE,2023-12-14,,Acquired by Pfizer Dec 2023
+^horizon therapeutics,AMGN,2023-10-06,,Acquired by Amgen Oct 2023

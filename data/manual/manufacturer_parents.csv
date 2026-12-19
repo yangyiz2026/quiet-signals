@@ -1,0 +1,68 @@
+pattern,parent,ticker,benchmark,valid_from,valid_to,note
+\bHIKMA\b|WEST-WARD|WEST WARD,Hikma,HIK.L,^FTSE,,,Injectables core business
+AUROBINDO|\bEUGIA\b|AUROMEDICS|AUROHEALTH,Aurobindo,AUROPHARMA.NS,^NSEI,,,
+\bALEMBIC\b,Alembic Pharmaceuticals,APLLTD.NS,^NSEI,,,
+\bZYDUS\b|\bCADILA\b,Zydus Lifesciences,ZYDUSLIFE.NS,^NSEI,,,
+FRESENIUS KABI|\bAPP PHARM,Fresenius,FRE.DE,^GDAXI,,,Kabi is one of four segments
+\bSANDOZ\b|FOUGERA,Sandoz,SDZ.SW,^SSMI,2023-10-04,,Listed after spin-off
+\bSANDOZ\b|FOUGERA,Novartis,NVS,SPY,,2023-10-03,Part of Novartis before spin-off
+\bALKEM\b,Alkem Laboratories,ALKEM.NS,^NSEI,,,
+\bLUPIN\b|NOVEL LAB,Lupin,LUPIN.NS,^NSEI,,,
+DR\.? ?REDDY,Dr. Reddy's,RDY,SPY,,,US ADR
+\bMYLAN\b|VIATRIS,Viatris,VTRS,SPY,2020-11-16,,Mylan (MYL) history before merger not in free data
+\bAMNEAL\b,Amneal,AMRX,SPY,2018-05-07,,Impax (IPXL) history before merger not in free data
+\bHOSPIRA\b|\bPFIZER\b,Pfizer,PFE,SPY,,,
+\bGLENMARK\b,Glenmark,GLENMARK.NS,^NSEI,,,
+\bGLAND\b,Gland Pharma,GLAND.NS,^NSEI,2020-11-23,,IPO Nov 2020
+\bBAXTER\b,Baxter,BAX,SPY,,,
+\bTEVA\b|\bPLIVA\b|\bIVAX\b|\bBARR\b,Teva,TEVA,SPY,,,
+\bACTAVIS\b|\bWATSON\b,Teva,TEVA,SPY,2016-08-02,,Allergan generics bought by Teva Aug 2016
+PRINSTON|\bSOLCO\b|ZHEJIANG HUAHAI|HUAHAI,Zhejiang Huahai,600521.SS,000300.SS,,,
+\bSUN PHARM|\bTARO\b,Sun Pharma,SUNPHARMA.NS,^NSEI,,,Taro majority-owned by Sun
+\bCIPLA\b|\bINVAGEN\b,Cipla,CIPLA.NS,^NSEI,,,
+\bTORRENT\b,Torrent Pharma,TORNTPHARM.NS,^NSEI,,,
+\bAJANTA\b,Ajanta Pharma,AJANTPHARM.NS,^NSEI,,,
+\bUNICHEM\b,Unichem,UNICHEMLAB.NS,^NSEI,,,
+\bMANKIND\b,Mankind Pharma,MANKIND.NS,^NSEI,2023-05-09,,IPO May 2023
+\bGRANULES\b,Granules India,GRANULES.NS,^NSEI,,,
+\bSTRIDES\b,Strides Pharma,STAR.NS,^NSEI,,,
+\bANI PHARM,ANI Pharmaceuticals,ANIP,SPY,,,
+\bBIOCON\b,Biocon,BIOCON.NS,^NSEI,,,
+\bJUBILANT\b,Jubilant Pharmova,JUBLPHARMA.NS,^NSEI,,,
+ICU MEDICAL|ICU MEDCL,ICU Medical,ICUI,SPY,,,
+\bAMPHASTAR\b|INTERNATIONAL MEDICATION SYS|INTL MEDICATION SYS,Amphastar,AMPH,SPY,,,IMS is an Amphastar subsidiary
+\bPERRIGO\b,Perrigo,PRGO,SPY,,,
+PADAGIS,Perrigo,PRGO,SPY,,2021-07-05,Perrigo Rx sold (became Padagis) Jul 2021
+HUMANWELL,Humanwell Healthcare,600079.SS,000300.SS,,,
+HENGRUI,Jiangsu Hengrui,600276.SS,000300.SS,,,
+AMERICAN REGENT|\bAM REGENT\b|LUITPOLD,Daiichi Sankyo,DSNKY,SPY,,,
+\bCAPLIN\b,Caplin Point,CAPLIPOINT.NS,^NSEI,,,
+\bBAUSCH\b|VALEANT,Bausch Health,BHC,SPY,,,
+\bNOVARTIS\b,Novartis,NVS,SPY,,,
+\bSANOFI\b,Sanofi,SNY,SPY,,,
+\bMERCK\b,Merck,MRK,SPY,,,
+\bTAKEDA\b,Takeda,TAK,SPY,,,
+\bASTRAZENECA\b,AstraZeneca,AZN,SPY,,,
+GLAXO|\bGSK\b,GSK,GSK,SPY,,,
+ELI LILLY,Eli Lilly,LLY,SPY,,,
+\bABBVIE\b,AbbVie,ABBV,SPY,,,
+JANSSEN|JOHNSON & JOHNSON|JOHNSON AND JOHNSON,J&J,JNJ,SPY,,,
+BRISTOL,Bristol Myers Squibb,BMY,SPY,,,
+\bAMGEN\b,Amgen,AMGN,SPY,,,
+\bCARDINAL HEALTH\b,Cardinal Health,CAH,SPY,,,Distributor/repackager; excluded as competitor (not a manufacturer)
+\bMCKESSON\b,McKesson,MCK,SPY,,,Distributor/repackager; excluded as competitor
+\bEAGLE PHARM,Eagle Pharmaceuticals,EGRX,SPY,,,
+\bSUPERNUS\b,Supernus,SUPN,SPY,,,
+\bCOLLEGIUM\b,Collegium,COLL,SPY,,,
+\bASSERTIO\b|DEPOMED,Assertio,ASRT,SPY,,,
+\bHARROW\b|IMPRIMIS,Harrow,HROW,SPY,,,
+\bLIQUIDIA\b,Liquidia,LQDA,SPY,,,
+\bAVADEL\b,Avadel,AVDL,SPY,,,
+\bOPTINOSE\b,OptiNose,OPTN,SPY,,,
+\bXERIS\b,Xeris,XERS,SPY,,,
+\bCORCEPT\b,Corcept,CORT,SPY,,,
+\bPACIRA\b,Pacira,PCRX,SPY,,,
+\bINDIVIOR\b,Indivior,INDV,SPY,,,
+\bJAZZ\b,Jazz,JAZZ,SPY,,,
+\bHORIZON\b,Horizon,AMGN,SPY,2023-10-06,,
+\bEMERGENT\b,Emergent BioSolutions,EBS,SPY,,,
