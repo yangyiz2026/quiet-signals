@@ -1,8 +1,9 @@
 """Load daily prices and turn them into clean daily returns.
 
 Input: data/raw/prices/prices.csv with columns ticker, date, adj_close,
-close, volume (written by local_download/download_prices.py). A CRSP file
-can be swapped in later through `load_crsp` without touching the analysis.
+close, volume (written by local_download/download_prices.py). Any file with
+the same columns (for example from CRSP) can replace it without touching the
+analysis.
 
 Cleaning rules (each one is a stated assumption):
 - Returns come from adjusted closes (dividends and splits included).

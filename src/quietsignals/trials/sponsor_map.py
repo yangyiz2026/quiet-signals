@@ -15,7 +15,8 @@ Two layers, no web requests:
 Limitation (stated in the README): firms that were delisted, acquired or
 went bankrupt before Dec 2026 are not in a current listing, so their
 events drop out. That is survivorship bias, and it biases Study A
-*against* finding underperformance. CRSP (when available) removes it.
+*against* finding underperformance. A database that keeps delisted firms
+(such as CRSP) would remove it.
 
 Precision matters more than recall: a false match adds pure noise to the
 event study; a missed match only shrinks the sample.

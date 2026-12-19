@@ -128,7 +128,7 @@ the direction it biases the result.
 |---|---|---|
 | **A1** Delays are bad news | Mean CAR [0,+60] = −1.5% (p = 0.37). Winsorized −2.8% (p = 0.004). | Naive yes, **matched no** (see below) |
 | **A2** Underreaction (slow drift, not day 0) | Day [0,+1] = −0.3% (p = 0.17). No day-0 reaction. | No reaction to drift *from* |
-| **A3** Cash runway | Not tested: needs historical balance sheets. | Deferred |
+| **A3** Cash runway | Not tested: needs historical balance sheets, which aren't freely available. | Out of scope |
 | **A4** Concentrated firms hurt more | ≤5 vs >5 active trials: medians −2.8% vs −2.9% (p = 0.71) | **No** |
 | **A5** Low-attention firms hurt more | *Opposite sign*: low-volume firms +12.5% vs high-volume −8.3%, driven by lottery moves (16.8% of low-volume events gain >50% in 60 days, vs 1.8%). Against matched placebos: low-volume +3.7 pts (p = 0.12), high-volume −3.4 pts (p = 0.08). | **No** (suggestive reverse pattern) |
 | **A6** Phase 3 delays matter more | Medians −3.7% vs −5.4% for Phase 1 (p = 0.60) | **No** |
@@ -237,17 +237,28 @@ out to be false.
 
 - **Survivorship.** Firms delisted before Dec 2026 are missing. This biases
   Study A *against* finding underperformance, since failed biotechs are the
-  likeliest losers. CRSP would fix it (WRDS access pending).
+  likeliest losers. A database that keeps delisted stocks (such as CRSP)
+  would fix it.
 - **Quarterly snapshots.** If a record changed twice between snapshots, it
   is dated to the later posting. This blurs day-0 effects.
-- **Cash runway (A3)** is untested, for lack of free historical balance
-  sheets.
+- **Cash runway (A3)** is out of scope, for lack of free historical
+  balance sheets.
 - **Shortage history** is limited to current shortages. Recalls fill the
   gap, but they are a different kind of shock.
 - **Molecule matching** merges extended- and immediate-release versions.
 - **NADAC** covers retail drugs, not most hospital injectables.
 
 Full list, with bias directions: [`docs/ASSUMPTIONS.md`](docs/ASSUMPTIONS.md).
+
+### Future work
+
+- **Remove survivorship** with price data that includes delisted firms
+  (CRSP or similar), then rerun Study A unchanged.
+- **Test cash runway (A3)** by adding quarterly cash and burn rate
+  (Compustat or SEC XBRL filings).
+- **Confirm the delay-minus-acceleration spread** on events after
+  December 2026, as a true out-of-sample test.
+- **Monthly snapshots** to sharpen event dates.
 
 ## 9. Reproduce it
 
@@ -271,8 +282,9 @@ file and run:
 
 **Prices.** Run [`local_download/download_prices.py`](local_download/download_prices.py)
 on your own machine. It fetches one ticker every 2 seconds and stops
-politely if rate-limited. Copy `prices.csv` to `data/raw/prices/`. A CRSP
-file can replace it without changing the analysis.
+politely if rate-limited. Copy `prices.csv` to `data/raw/prices/`. Any
+price file with the same columns can replace it without changing the
+analysis.
 
 **Sponsor list.** `make events-a` expects the public NASDAQ/NYSE/AMEX
 listing snapshot from github.com/rreichel3/US-Stock-Symbols in
