@@ -1,0 +1,26 @@
+company_name_in_fda,parent_company,ticker,exchange,listed,needs_verification,note
+"Fresenius Kabi USA, LLC",Fresenius SE,FRE.DE,XETRA,yes,no,Kabi is one segment of a diversified group; low materiality per drug
+"Hospira, Inc., a Pfizer Company",Pfizer,PFE,NYSE,yes,no,Very low materiality: one generic is tiny vs Pfizer revenue
+Pfizer Inc.,Pfizer,PFE,NYSE,yes,no,
+"Hikma Pharmaceuticals USA, Inc.",Hikma Pharmaceuticals,HIK.L,LSE,yes,no,Injectables are a core segment; one of the more exposed listed firms
+"Teva Pharmaceuticals USA, Inc.",Teva,TEVA,NYSE,yes,no,
+Baxter Healthcare,Baxter International,BAX,NYSE,yes,no,
+Vantive US Healthcare LLC,Vantive (ex-Baxter kidney care),,,no,yes,Believed sold by Baxter to a private buyer in 2025; confirm and confirm date
+Eugia US LLC,Aurobindo Pharma,AUROPHARMA.NS,NSE,yes,no,Eugia is Aurobindo's injectables arm
+Aurobindo Pharma USA,Aurobindo Pharma,AUROPHARMA.NS,NSE,yes,no,
+Sanofi-Aventis U.S. LLC,Sanofi,SNY,NASDAQ ADR,yes,no,
+"Upsher-Smith Laboratories, LLC",Bora Pharmaceuticals,6472.TWO,TPEx,yes,yes,Believed acquired by Bora in 2024; before that private (Sawai). Confirm dates
+Accord Healthcare Inc.,Intas Pharmaceuticals,,,no,no,Private parent
+Sandoz Inc.,Sandoz Group,SDZ.SW,SIX,yes,no,Listed only since Oct 2023 spin-off from Novartis (NOVN.SW before)
+"Somerset Therapeutics, LLC",Somerset Therapeutics,,,no,yes,Believed private
+Otsuka ICU Medical LLC,ICU Medical / Otsuka JV,ICUI,NASDAQ,partial,yes,JV structure; confirm ICU Medical's stake and start date
+Amneal Pharmaceuticals,Amneal,AMRX,NASDAQ,yes,no,Mid-cap generics maker; likely the most exposed US listing
+Gland Pharma Limited,Gland Pharma,GLAND.NS,NSE,yes,no,Injectables specialist
+"Sun Pharmaceutical Industries, Inc.",Sun Pharma,SUNPHARMA.NS,NSE,yes,no,
+"Jiangsu Hengrui Pharmaceuticals Co., Ltd.",Jiangsu Hengrui,600276.SS,SSE,yes,no,
+Takeda Pharmaceuticals USA Inc.,Takeda,TAK,NYSE ADR,yes,no,
+Padagis US LLC,Padagis,,,no,yes,Believed private
+B. Braun Medical Inc.,B. Braun,,,no,no,Private family-owned
+"Lannett Company, Inc.",Lannett,,,no,yes,Was LCI on NYSE until 2023 bankruptcy; listed history usable only pre-2023
+"Mylan Pharmaceuticals Inc., a Viatris Company",Viatris,VTRS,NASDAQ,yes,no,Mylan (MYL) before Nov 2020 merger
+"Mylan Institutional, a Viatris Company",Viatris,VTRS,NASDAQ,yes,no,

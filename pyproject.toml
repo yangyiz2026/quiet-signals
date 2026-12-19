@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quietsignals"
+version = "0.1.0"
+description = "Do markets read government databases? Event studies on clinical-trial delays and drug shortages."
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.0", "numpy>=1.24", "scipy>=1.10", "statsmodels>=0.14",
+  "requests>=2.31", "pyarrow>=14", "rapidfuzz>=3.0", "yfinance>=0.2.40",
+  "matplotlib>=3.8", "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
