@@ -1,0 +1,2 @@
+test,estimate,ci_lo,ci_hi,p
+"EXPLORATORY: (delay - placebo) - (accel - placebo), CAR[2,60], winsorized",-0.04224323754350067,-0.08387029105057295,-0.0018084870195013455,0.0395

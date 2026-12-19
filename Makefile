@@ -1,9 +1,14 @@
 # Rebuild everything from raw data. Each step caches its downloads under data/raw/.
 PY = PYTHONPATH=src python3 -W ignore
 
-.PHONY: all test data-b events-a events-b prices study-a study-b clean-results
 
-all: test events-a events-b study-a study-b
+.PHONY: report all test data-b events-a events-b prices study-a study-b clean-results
+
+all: test events-a events-b study-a study-b report
+
+report:
+	$(PY) -m quietsignals.report
+	$(PY) -c "from quietsignals.report import spread_test; print(spread_test())"
 
 test:
 	$(PY) -m pytest -q
@@ -28,6 +33,8 @@ events-b:
 # prices.csv to data/raw/prices/prices.csv (see README, "Prices").
 study-a:
 	$(PY) -m quietsignals.trials.analysis
+	$(PY) -m quietsignals.trials.analysis_extra
+	$(PY) -c "from quietsignals.trials.analysis_extra import matched_placebo as m; m(kind='delay'); m(kind='accel')"
 
 study-b:
 	$(PY) -m quietsignals.shortages.analysis

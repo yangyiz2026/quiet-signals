@@ -182,7 +182,55 @@ def main():
                             "t_alpha": fit["t_alpha"], "p_alpha": fit["p_alpha"], "days": fit["n_days"],
                             "avg_names": port.n_names.mean(), "betas": json.dumps({k: round(v, 3) for k, v in fit["betas"].items()})})
     pd.DataFrame(prt).to_csv(TAB / "B_portfolio.csv", index=False)
+    tmp = pd.concat([time_matched_placebo(groups, res, window=w) for w in [(0, 20), (0, 60)]], ignore_index=True)
+    tmp.to_csv(TAB / "B_time_matched_placebo.csv", index=False)
     print(pd.concat(tabs).to_string())
+    print(tmp.to_string())
+
+
+
+def time_matched_placebo(groups: dict, res: dict, window=(0, 60), draws: int = 5, seed: int = 3, span_days: int = 180) -> pd.DataFrame:
+    """Same firm, random dates within +/- span_days of the real event (and
+    >= 30 days from any event of the same trigger for that firm). Controls for
+    sector- or period-wide moves (e.g. a 2026 generics rally), which a
+    whole-sample placebo cannot."""
+    from scipy import stats
+    rng = np.random.default_rng(seed)
+    R = returns_wide()
+    rows = []
+    for lab, sub in groups.items():
+        busy = {t: g.event_date.values for t, g in sub.groupby("ticker")}
+        real = pd.Series({r.event_id: r.car(*window) for r in res[lab]})
+        pl = []
+        for e in sub.itertuples():
+            if e.event_id not in real.index:
+                continue
+            b = e.benchmark if e.benchmark in R.columns else "SPY"
+            s = R[e.ticker].dropna()
+            lo, hi = e.event_date - pd.Timedelta(days=span_days), e.event_date + pd.Timedelta(days=span_days)
+            cand = s.index[(s.index >= lo) & (s.index <= hi) & (s.index <= R.index.max() - pd.Timedelta(days=95))]
+            far = np.ones(len(cand), bool)
+            for x in busy.get(e.ticker, []):
+                far &= np.abs((cand.values - x).astype("timedelta64[D]").astype(int)) > 30
+            cand = cand[far]
+            if len(cand) == 0:
+                continue
+            for d in rng.choice(cand, size=min(draws, len(cand)), replace=False):
+                r = abnormal_returns("p", pd.Timestamp(d), s, R[[b]].dropna(), windows=Windows(win_end=60))
+                if r is not None:
+                    pl.append(r.car(*window))
+        pl = pd.Series(pl)
+        if len(real) < 10 or len(pl) < 10:
+            continue
+        pd.DataFrame({"car": pl}).to_parquet(PROC / f"B_placebo_{lab.split(' (')[0].replace(': ', '_').replace(' ', '_')}_{window[0]}_{window[1]}.parquet")
+        pd.DataFrame({"car": real}).to_parquet(PROC / f"B_event_{lab.split(' (')[0].replace(': ', '_').replace(' ', '_')}_{window[0]}_{window[1]}.parquet")
+        rows.append({"sample": lab, "window": str(window), "N_events": len(real), "N_placebo": len(pl),
+                     "mean_event": real.mean(), "mean_placebo": pl.mean(), "diff_mean": real.mean() - pl.mean(),
+                     "p_mean": stats.ttest_ind(real, pl, equal_var=False).pvalue,
+                     "median_event": real.median(), "median_placebo": pl.median(),
+                     "p_median": stats.mannwhitneyu(real, pl).pvalue})
+    out = pd.DataFrame(rows)
+    return out
 
 
 if __name__ == "__main__":

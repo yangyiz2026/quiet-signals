@@ -1,0 +1,9 @@
+test,N,value,p
+"sign test: share of delay CARs [2,60] < 0",1639,0.5485051860890787,9.400923503108215e-05
+"median delay CAR [2,60] (Wilcoxon signed-rank)",1639,-0.03229045925108941,0.00016650918581966775
+A5 medians: low-volume tercile,547,0.04087325692266382,
+A5 medians: high-volume tercile,547,-0.07344866868690744,
+A5 Mann-Whitney low vs high,1094,0.11432192560957126,1.9209779372836684e-09
+A5 share > +50% in 60 days: low vs high,1094,0.168 vs 0.018,
+A4 concentration <=5 vs >5 (medians),1619,-0.0278 vs -0.0285,0.7095232494555276
+A6 Phase 3 vs Phase 1 (medians),724,-0.0373 vs -0.0540,0.5980063442117762

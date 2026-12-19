@@ -1,0 +1,5 @@
+portfolio,model,alpha_annual,t_alpha,p_alpha,days,avg_names,betas
+"Recall competitors, hold [1,20] (US listings)",SPY market model,0.026090173132155812,0.39175849385635614,0.6952366656644438,2249,6.327295183202964,"{""SPY"": 0.758}"
+"Recall competitors, hold [1,20] (US listings)",FF5 + momentum,0.02534159839825758,0.4062573833729683,0.6845534949087859,2305,6.327295183202964,"{""Mkt-RF"": 0.722, ""SMB"": 0.288, ""HML"": -0.056, ""RMW"": -0.035, ""CMA"": 0.356, ""Mom"": -0.105}"
+"Recalling firms, hold [1,20] (US listings)",SPY market model,-0.0034321804412950074,-0.025685480969286915,0.979508204545535,906,3.580082135523614,"{""SPY"": 0.71}"
+"Recalling firms, hold [1,20] (US listings)",FF5 + momentum,-0.00796442418786932,-0.062433334901158356,0.9502177493177847,918,3.580082135523614,"{""Mkt-RF"": 0.671, ""SMB"": 0.24, ""HML"": -0.061, ""RMW"": 0.068, ""CMA"": 0.168, ""Mom"": -0.107}"
