@@ -1,0 +1,2 @@
+test,N_events,mean,median,t,p,pct_effect
+"B3 price channel: post(+1..+6) - pre(-6..-2), shortage minus control, log points",55,-0.011384208315352105,0.02120774810710041,-0.494733403128687,0.6227952648563343,-0.011319653416893827

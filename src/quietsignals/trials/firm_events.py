@@ -74,6 +74,7 @@ def build() -> pd.DataFrame:
         phase=("phase_b", lambda s: "Phase 3" if (s == "Phase 3").any() else ("Phase 2" if (s == "Phase 2").any() else s.iloc[0])),
         any_terminated=("terminated_or_suspended", "max"), enroll_shortfall=("enroll_shortfall", "min"),
         months_to_old_pcd=("months_to_old_pcd", "min"), n_active=("n_active_ticker", "max"),
+        submitted_date=("last_update_submitted_1", "min"),
         method=("method", "first"), score=("score", "min"), sponsor=("lead_sponsor_1", "first"),
         nct_ids=("nct_id", lambda s: ";".join(sorted(set(s))[:20])),
     ).reset_index(drop=True)

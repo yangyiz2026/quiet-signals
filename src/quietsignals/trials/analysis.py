@@ -200,6 +200,19 @@ def main():
             if row.type == "delay" and not row.big_pharma and (i == 0 or (row.event_date - dates[i - 1]).days > 60):
                 clean_ids.add(row.event_id)
     rob.append(table([r for r in results["Delays, small/mid firms"] if r.event_id in clean_ids], "no other event in prior 60 days", [(0, 1), (2, 60)]))
+    # Registry-attention test: re-date each event to when the sponsor SUBMITTED the
+    # update (private) instead of when it was POSTED (public). A reaction centred on
+    # the submission date points to another disclosure channel (e.g. a press release).
+    sub_ev = d.dropna(subset=["submitted_date"]).copy()
+    sub_ev = sub_ev[(sub_ev.event_date - sub_ev.submitted_date).dt.days >= 3]
+    sub_ev["event_id"] = sub_ev.event_id + "|submitted"
+    sub_ev["event_date"] = sub_ev.submitted_date
+    r_sub, _ = compute(sub_ev)
+    rob.append(table(r_sub, "dated by SUBMISSION (posting >= 3 days later)", [(-1, 1), (0, 1), (2, 60)]))
+    ids = set(e.replace("|submitted", "") for e in sub_ev.event_id)
+    rob.append(table([r for r in results["Delays, small/mid firms"] if r.event_id in ids], "same events dated by POSTING", [(-1, 1), (0, 1), (2, 60)]))
+    lag = (d.event_date - d.submitted_date).dt.days
+    pd.DataFrame({"stat": ["median days submitted->posted", "share >= 3 days"], "value": [lag.median(), (lag >= 3).mean()]}).to_csv(TAB / "A_registry_lag.csv", index=False)
     pd.concat(rob, ignore_index=True).to_csv(TAB / "A_robustness.csv", index=False)
     print(allt.to_string())
 

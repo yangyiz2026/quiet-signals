@@ -27,7 +27,7 @@ from ..common.http import ROOT
 
 SNAP = ROOT / "data" / "interim" / "aact_snapshots"
 OUT = ROOT / "data" / "processed" / "trial_events.parquet"
-COLS = ["nct_id", "last_update_posted", "primary_completion_date", "primary_completion_type",
+COLS = ["nct_id", "last_update_posted", "last_update_submitted", "primary_completion_date", "primary_completion_type",
         "completion_date", "overall_status", "phase", "study_type", "enrollment", "enrollment_type",
         "lead_class", "lead_sponsor", "brief_title", "why_stopped", "number_of_facilities", "start_date"]
 
